@@ -1,0 +1,10 @@
+{
+  "name": "ZYNOVARA",
+  "short_name": "Zynovara",
+  "description": "Healthcare technology and AI analytics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#102A43",
+  "icons": []
+}
